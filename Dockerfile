@@ -1,6 +1,6 @@
-FROM python:3.14-slim
+FROM python:3.11-slim
 
-RUN apt update && apt install -y bash nano
+RUN apt update && apt install -y bash nano git
 
 WORKDIR /home
 

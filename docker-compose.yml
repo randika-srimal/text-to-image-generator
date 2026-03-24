@@ -1,6 +1,9 @@
 services:
   text-to-image-api:
     container_name: text-to-image-api-container
+    environment:
+      # Keep Modal credentials on the mounted workspace so they survive container recreation.
+      MODAL_CONFIG_PATH: /home/.modal.toml
     volumes:
       - ./:/home:delegated
     build: 
